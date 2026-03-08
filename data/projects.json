@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Solar Energy Expansion",
+    "sector": "Energy",
+    "summary_short": "Solar energy solutions for urban areas",
+    "intro_short": "Solar energy is becoming a major renewable resource.",
+    "impact": "Reduces carbon emissions.",
+    "feature_img_url": "https://picsum.photos/600/300",
+    "original_source_url": "https://example.com"
+  },
+  {
+    "id": 2,
+    "title": "Electric Transport",
+    "sector": "Transportation",
+    "summary_short": "Development of EV infrastructure",
+    "intro_short": "Electric vehicles reduce fossil fuel usage.",
+    "impact": "Cleaner transportation systems.",
+    "feature_img_url": "https://picsum.photos/600/300",
+    "original_source_url": "https://example.com"
+  },
+  {
+    "id": 3,
+    "title": "Urban Green Roofs",
+    "sector": "Infrastructure",
+    "summary_short": "Green roofs help cool cities",
+    "feature_img_url": "https://picsum.photos/600/300",
+    "intro_short": "Green roofs reduce heat and improve air quality.",
+    "impact": "Lower urban heat island effect.",
+    "original_source_url": "https://example.com/green-roofs"
+  }
+]
